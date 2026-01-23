@@ -11,6 +11,8 @@ A robust Flutter application designed to help users track and manage their daily
 
 - **Custom UI:** Implements a professional Teal and Orange color theme as per the project requirements.
 
+-**Exact Weekly Scheduling:** Supports specific days of the week (e.g., "Only Sundays") perfect for weekly supplements.
+
 ## Technical Implementation
 - **Background Tasks:** Configured Android Broadcast Receivers for reliable alarms even after device reboots.
 
