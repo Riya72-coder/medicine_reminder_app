@@ -40,4 +40,8 @@ You can find the demo video and the installable APK file at the link below:
 
 - Use the following command to start the app:
   ```bash
+<<<<<<< HEAD
   flutter run
+=======
+  flutter run
+>>>>>>> 452be53 (added weekly scheduling and dosage support)
