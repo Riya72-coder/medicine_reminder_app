@@ -71,6 +71,7 @@ class _AddMedicineScreenState extends State<AddMedicineScreen> {
                     name: nameController.text,
                     dosage: doseController.text,
                     time: selectedTime.format(context),
+                    dayOfWeek: selectedDay,
                   );
                   // save it using Provider
                   Provider.of<MedicineProvider>(context, listen: false).addMedicine(newMed);
